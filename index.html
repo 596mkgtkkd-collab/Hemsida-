@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinebrockers – Lyxiga Vinimportörer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="age-verification" class="age-overlay">
+    <div class="age-modal">
+      <h2>Välkommen till Vinebrockers</h2>
+      <p>Denna webbplats riktar sig till vinbranschen.<br>För att fortsätta måste du bekräfta att du är 25 år eller äldre.</p>
+      <div class="age-consent">
+        <input type="checkbox" id="age-consent-checkbox">
+        <label for="age-consent-checkbox">Jag är 25 år eller äldre</label>
+      </div>
+      <div class="age-buttons">
+        <button id="age-yes" disabled>Fortsätt</button>
+      </div>
+      <div class="age-leave">
+        <a href="#" id="leave-site">Lämna sidan</a>
+      </div>
+    </div>
+  </div>
+  <div id="main-content" class="hidden">
+    <header>
+      <div class="logo">Vinebrockers</div>
+      <nav>
+        <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#" class="nav-link" data-page="home">Startsida</a></li>
+          <li><a href="#" class="nav-link" data-page="producers">Producenter</a></li>
+          <li><a href="#" class="nav-link" data-page="category">Kategori</a></li>
+          <li><a href="#" class="nav-link" data-page="about">Om oss</a></li>
+          <li><a href="#" class="nav-link" data-page="contact">Kontakt</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="page-content">
+      <!-- Content will be injected here by script.js -->
+    </main>
+    <footer>
+      <p>&copy; 2026 Vinebrockers. Alla rättigheter förbehållna.</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
